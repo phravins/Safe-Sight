@@ -1,4 +1,4 @@
-# 🔐 SafeSight - AI-Powered Facial Recognition Security System
+# SafeSight - AI-Powered Facial Recognition Security System
 
 <div align="center">
 
@@ -16,7 +16,7 @@
 
 [Features](#-features) • [Installation](#-installation) • [Usage](#-usage) • [Architecture](#-architecture) • [Documentation](#-documentation)
 
-## 🔍 Overview
+## Overview
 
 SafeSight is an advanced security system that combines **OpenCV facial recognition** with a modern **React web interface** to provide real-time monitoring and intelligent alerts. The system can detect and recognize authorized individuals while flagging unknown persons with instant notifications.
 
@@ -31,38 +31,38 @@ SafeSight is an advanced security system that combines **OpenCV facial recogniti
 
 ---
 
-## ✨ Features
+## Features
 
-### 🎥 Facial Recognition
-- ✅ **LBPH (Local Binary Patterns Histograms)** face recognition
-- ✅ **Haar Cascade** classifier for face detection
-- ✅ **Confidence scoring** with adjustable thresholds
-- ✅ **Multi-person training** with individual datasets
-- ✅ **Real-time detection** at 10-15 FPS
+### Facial Recognition
+- **LBPH (Local Binary Patterns Histograms)** face recognition
+- **Haar Cascade** classifier for face detection
+- **Confidence scoring** with adjustable thresholds
+- **Multi-person training** with individual datasets
+- **Real-time detection** at 10-15 FPS
 
-### 🌐 Web Interface
-- ✅ **Live camera feed** with detection overlays
-- ✅ **Unified login system** for admin and users
-- ✅ **Admin dashboard** with user management
-- ✅ **Real-time alerts** with visual and audio notifications
-- ✅ **Responsive design** with Tailwind CSS
-- ✅ **Dark mode** interface
+### Web Interface
+- **Live camera feed** with detection overlays
+- **Unified login system** for admin and users
+- **Admin dashboard** with user management
+- **Real-time alerts** with visual and audio notifications
+- **Responsive design** with Tailwind CSS
+- **Dark mode** interface
 
-### 🔔 Alerts & Notifications
-- ✅ **Unknown person detection** with instant alerts
-- ✅ **Voice-over announcements** for known/unknown persons
-- ✅ **Alert history** with timestamps
-- ✅ **SMS & Email ready** (integration templates included)
+### Alerts & Notifications
+- **Unknown person detection** with instant alerts
+- **Voice-over announcements** for known/unknown persons
+- **Alert history** with timestamps
+- **SMS & Email ready** (integration templates included)
 
-### 👥 User Management
-- ✅ **User registration** with admin approval
-- ✅ **User deletion** with safeguards
-- ✅ **Role-based permissions** (admin/user)
-- ✅ **Session management** with secure logout
+### User Management
+- **User registration** with admin approval
+- **User deletion** with safeguards
+- **Role-based permissions** (admin/user)
+- **Session management** with secure logout
 
 ---
 
-## 🎬 Demo
+## Demo
 
 ### Monitor Screen
 - Live video feed with real-time face detection
@@ -77,7 +77,7 @@ SafeSight is an advanced security system that combines **OpenCV facial recogniti
 
 ---
 
-## 📦 Prerequisites
+## Prerequisites
 
 ### System Requirements
 - **Operating System**: Windows 10/11, macOS, or Linux
@@ -93,7 +93,7 @@ SafeSight is an advanced security system that combines **OpenCV facial recogniti
 
 ---
 
-## 🚀 Installation
+## Installation
 
 ### 1. Clone the Repository
 
@@ -156,7 +156,7 @@ python 02_face_training.py
 
 ---
 
-## 🎯 Usage
+## Usage
 
 ### Starting the Application
 
@@ -244,7 +244,7 @@ python face_recognition_server.py
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
@@ -295,7 +295,7 @@ python face_recognition_server.py
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 SAFE SIGHT/
@@ -334,7 +334,7 @@ SAFE SIGHT/
 
 ---
 
-## ⚙️ Configuration
+## Configuration
 
 ### Adjusting Recognition Threshold
 
@@ -420,7 +420,7 @@ EVENT_COOLDOWN = 3  # Seconds between events
 
 ---
 
-## 🔧 Troubleshooting
+## Troubleshooting
 
 ### Camera Not Opening
 
@@ -474,7 +474,7 @@ socketio.run(app, debug=True, use_reloader=False)
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please follow these steps:
 
@@ -493,19 +493,19 @@ Contributions are welcome! Please follow these steps:
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
-## 👨‍💻 Authors
+## Authors
 
 - **PHRAVIN S** - *Computer programmer* - [GitHub Profile](https://github.com/phravins)
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - OpenCV community for face recognition algorithms
 - React team for the excellent framework
@@ -514,7 +514,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-## 📞 Support
+## Support
 
 For issues and questions:
 - **GitHub Issues**: [Report a bug](https://github.com/yourusername/safesight/issues)
